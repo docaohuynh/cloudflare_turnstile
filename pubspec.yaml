@@ -1,7 +1,7 @@
 name: cloudflare_turnstile
 description: A free CAPTCHAs alternative to enhance security and protect against bots.
 repository: https://github.com/Nika0000/cloudflare_turnstile
-version: 3.8.3
+version: 3.8.4
 publish_to: none
 
 platforms:
@@ -19,10 +19,10 @@ dependencies:
   flutter:
     sdk: flutter
 
-  web: ^1.1.1
-  zikzak_inappwebview: 6.2.0
   material_ui: any
-
+  web: ^1.1.1
+  zikzak_inappwebview: 6.7.0
+  
 dev_dependencies:
   flutter_test:
     sdk: flutter
